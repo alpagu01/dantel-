@@ -1,0 +1,2 @@
+# dantel-
+mor olanı güzel
